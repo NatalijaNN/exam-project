@@ -1,8 +1,3 @@
-/* =========================================
-   SKATE AARHUS - style.css
-   Colours from the Figma variables
-   ========================================= */
-
 :root {
   --night: #161615;
   --concrete: #a7a7a2;
@@ -12,7 +7,7 @@
   --line: #494946;
 }
 
-/* ---------- BASIC RESET ---------- */
+/* BASIC */
 * {
   margin: 0;
   padding: 0;
@@ -20,8 +15,7 @@
 }
 
 body {
-  background-color: var(--night);
-  background-image: url("assets/page-graffiti-desktop.png"); /* the graffiti texture */
+  background-image: url("assets/page_graffiti_desktop.png"); /* the graffiti texture */
   background-size: cover;
   color: var(--concrete);
   font-family: "Space Grotesk", sans-serif;
@@ -50,7 +44,7 @@ h3 {
   letter-spacing: 1px;
 }
 
-/* ---------- BUTTONS ---------- */
+/* BUTTONS */
 .button {
   display: inline-block;
   background-color: var(--neon-lime);
@@ -90,8 +84,9 @@ h3 {
   color: var(--neon-lime);
 }
 
-/* ---------- HEADER / NAVIGATION ---------- */
+/* HEADER / NAVIGATION */
 header {
+position:relative;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -136,7 +131,7 @@ nav a.current {
   border-bottom: 2px solid var(--hot-pink);
 }
 
-/* ---------- FOOTER ---------- */
+/* FOOTER */
 footer {
   display: flex;
   align-items: center;
@@ -149,9 +144,7 @@ footer p {
   font-size: 14px;
 }
 
-/* =========================================
-   HOME PAGE
-   ========================================= */
+/* HOME PAGE */
 .hero {
   display: flex;
   justify-content: space-between;
@@ -193,7 +186,8 @@ footer p {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 1120px;
+  width: calc(100% - 40px);
+  max-width: 1120px;
   height: 360px;
   margin: 0 auto 84px;
   padding: 0 80px 0 60px;
@@ -287,9 +281,7 @@ footer p {
   margin: 50px 0 50px;
 }
 
-/* =========================================
-   OVERLAY (bulletin board post)
-   ========================================= */
+/* OVERLAY (bulletin board post) */
 .overlay {
   display: none; /* hidden until the button is clicked */
   position: fixed;
@@ -385,9 +377,7 @@ footer p {
   display: none;
 }
 
-/* =========================================
-   PLACE PAGES (Magos, Skatescene, Skateducate)
-   ========================================= */
+/* PLACE PAGES (Magos, Skatescene, Skateducate) */
 
 /* Keeps the title and the two columns in the middle,
    so they don't spread out on big screens */
@@ -417,7 +407,7 @@ footer p {
   font-size: 48px;
 }
 
-/* Two columns: left is 778 wide, right is 553 wide (like in Figma) */
+/* Two columns */
 .place-layout {
   display: grid;
   grid-template-columns: 778fr 553fr;
@@ -448,7 +438,6 @@ footer p {
   border: none;
 }
 
-/* Three photos in a row, same total width as the boxes above */
 .photo-row {
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
@@ -474,7 +463,7 @@ footer p {
 }
 
 .map {
-  aspect-ratio: 553 / 312; /* same shape as in Figma */
+  aspect-ratio: 553 / 312;
   border: 2px solid var(--line);
   margin-bottom: 30px;
 }
@@ -601,4 +590,131 @@ button.chip-active:hover {
 .event-title {
   flex-grow: 1;
   font-size: 14px;
+}
+
+/*PHONE VERSION (screens 768px wide or smaller)*/
+
+.menu-button {
+  display: none;
+  background: none;
+  border: none;
+  color: var(--concrete);
+  font-size: 28px;
+}
+
+@media (max-width: 768px) {
+
+  /* Header: hides the links, shows the menu button */
+  .lang-button {
+    margin-left: auto;
+    margin-right: 12px;
+  }
+
+  .menu-button {
+    display: block;
+  }
+
+  nav {
+    display: none;
+    position: absolute;
+    top: 73px;
+    left: 0;
+    width: 100%;
+    margin: 0;
+    padding: 20px;
+    flex-direction: column;
+    background-color: var(--night);
+    z-index: 5;
+  }
+
+  nav.open {
+    display: flex;
+  }
+
+  /* Puts things under each other instead of next to each other */
+  .hero,
+  .place-card,
+  .board,
+  .info-box {
+    flex-direction: column;
+  }
+
+  /* Lets things be as wide as the screen */
+  .hero-text,
+  .hero-image,
+  .place-text,
+  .place-image,
+  .note,
+  .info-box > div,
+  .overlay-box {
+    width: 100%;
+  }
+
+  /* Lets things be as tall as they need */
+  .hero-image,
+  .place-card,
+  .place-image,
+  .big-image {
+    height: auto;
+  }
+
+  .hero {
+    padding: 30px 20px;
+  }
+
+  .hero-text h1 {
+    font-size: 34px;
+  }
+
+  .hero-image {
+    margin-top: 30px;
+  }
+
+  /* Smaller space at the sides */
+  .bulletin,
+  .page-title,
+  footer {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .section-title {
+    margin-left: 20px;
+  }
+
+  .bulletin .section-title {
+    margin-left: 0;
+  }
+
+  .place-card,
+  .board {
+    padding: 20px;
+  }
+
+  .place-image {
+    order: -1; 
+  }
+
+  .board .button {
+    position: static;
+    align-self: flex-end;
+  }
+
+  /* Subpages */
+  .place-layout {
+    display: flex;
+    flex-direction: column;
+    padding: 0 20px 30px;
+  }
+
+  .left-column,
+  .right-column {
+    display: contents;
+  }
+
+  .map { order: 1; }
+  .info-box { order: 2; }
+  .events { order: 3; margin-bottom: 20px; }
+  .photo-row { order: 4; }
+  .photo-big { order: 5; }
 }

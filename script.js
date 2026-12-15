@@ -57,12 +57,6 @@ if (overlay) {
     overlay.classList.remove("open");
   });
 
-  // Close the overlay when you click on the dark background
-  overlay.addEventListener("click", function (event) {
-    if (event.target === overlay) {
-      overlay.classList.remove("open");
-    }
-  });
 
   // Send the post
   sendButton.addEventListener("click", async function () {
@@ -128,4 +122,19 @@ filterButtons.forEach(function (button) {
     // Go back to the top of the list
     document.querySelector(".event-list").scrollTop = 0;
   });
+});
+
+/* ---------- 4. PHONE MENU BUTTON ---------- */
+
+const menuButton = document.querySelector("#menu-button");
+const nav = document.querySelector("nav");
+
+// Show or hide the links when the menu button is clicked
+menuButton.addEventListener("click", function () {
+  nav.classList.toggle("open");
+});
+
+// Close the menu again when a link in it is clicked
+nav.addEventListener("click", function () {
+  nav.classList.remove("open");
 });
