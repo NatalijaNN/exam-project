@@ -1,0 +1,604 @@
+/* =========================================
+   SKATE AARHUS - style.css
+   Colours from the Figma variables
+   ========================================= */
+
+:root {
+  --night: #161615;
+  --concrete: #a7a7a2;
+  --neon-lime: #c8f31d;
+  --hot-pink: #ff4db8;
+  --card: #222220;
+  --line: #494946;
+}
+
+/* ---------- BASIC RESET ---------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: var(--night);
+  background-image: url("assets/page-graffiti-desktop.png"); /* the graffiti texture */
+  background-size: cover;
+  color: var(--concrete);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 14px;
+  line-height: 1.4;
+}
+
+img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+h1,
+h2,
+h3 {
+  font-family: "Anton", sans-serif;
+  font-weight: 400;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+/* ---------- BUTTONS ---------- */
+.button {
+  display: inline-block;
+  background-color: var(--neon-lime);
+  color: var(--night);
+  border: none;
+  padding: 14px 20px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 4px 4px 0 var(--hot-pink);
+  cursor: pointer;
+}
+
+.button:hover {
+  box-shadow: 2px 2px 0 var(--hot-pink);
+}
+
+.button-outline {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--concrete);
+  border: 2px solid var(--concrete);
+  padding: 12px 18px;
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  box-shadow: 3px 3px 0 var(--line);
+  cursor: pointer;
+}
+
+.button-outline:hover {
+  border-color: var(--neon-lime);
+  color: var(--neon-lime);
+}
+
+/* ---------- HEADER / NAVIGATION ---------- */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 73px;
+  padding: 0 20px;
+  border-bottom: 1px solid var(--line);
+}
+
+.logo {
+  font-family: "Anton", sans-serif;
+  font-size: 28px;
+  color: var(--neon-lime);
+  text-shadow: 3px 3px 0 var(--hot-pink);
+  text-transform: uppercase;
+}
+
+nav {
+  display: flex;
+  gap: 18px;
+  margin-left: 18px;
+  flex-grow: 1;
+}
+
+nav a {
+  font-size: 14px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding-bottom: 3px;
+}
+
+.lang-button .active {
+  color: var(--neon-lime);
+}
+
+nav a:hover {
+  color: var(--neon-lime);
+}
+
+nav a.current {
+  color: var(--neon-lime);
+  border-bottom: 2px solid var(--hot-pink);
+}
+
+/* ---------- FOOTER ---------- */
+footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 57px;
+  border-top: 2px solid var(--line);
+}
+
+footer p {
+  font-size: 14px;
+}
+
+/* =========================================
+   HOME PAGE
+   ========================================= */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  padding: 84px 65px 0 70px;
+}
+
+.hero-text {
+  width: 590px;
+}
+
+.hero-text h1 {
+  font-size: 64px;
+  line-height: 1.4;
+  text-shadow: 3px 3px 0 #000000;
+}
+
+.hero-text h1 .highlight {
+  color: var(--neon-lime);
+}
+
+.hero-text p {
+  margin: 15px 0 55px;
+}
+
+.hero-image {
+  width: 697px;
+  height: 477px;
+  border: 2px solid var(--concrete);
+}
+
+.section-title {
+  color: var(--hot-pink);
+  font-size: 36px;
+  margin: 25px 0 40px 70px;
+}
+
+/* the three place cards */
+.place-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 1120px;
+  height: 360px;
+  margin: 0 auto 84px;
+  padding: 0 80px 0 60px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+}
+
+.place-text {
+  width: 385px;
+}
+
+.place-text h2 {
+  font-size: 40px;
+}
+
+.place-text p {
+  color: var(--hot-pink);
+  font-size: 16px;
+  font-weight: 700;
+  text-transform: capitalize;
+  margin: 10px 0 60px;
+}
+
+.place-image {
+  width: 421px;
+  height: 285px;
+}
+
+/* bulletin board */
+.bulletin {
+  padding: 0 57px 0 61px;
+}
+
+.bulletin .section-title {
+  color: var(--concrete);
+  margin-left: 9px;
+}
+
+.board {
+  position: relative;
+  display: flex;
+  gap: 50px;
+  min-height: 296px;
+  padding: 50px 60px 110px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  flex-wrap: wrap;
+}
+
+.note {
+  width: 240px;
+  min-height: 190px;
+  padding: 30px 22px 20px;
+  background-color: var(--hot-pink);
+  color: var(--night);
+  font-size: 14px;
+  font-weight: 700;
+  box-shadow: 4px 4px 0 #000000;
+}
+
+.note:nth-child(1) {
+  transform: rotate(3deg);
+}
+
+.note:nth-child(2) {
+  transform: rotate(-4deg);
+}
+
+.note:nth-child(3) {
+  transform: rotate(2deg);
+}
+
+.note p {
+  white-space: pre-line;
+}
+
+.note small {
+  display: block;
+  margin-top: 15px;
+  font-size: 11px;
+}
+
+.board .button {
+  position: absolute;
+  right: 44px;
+  bottom: 33px;
+}
+
+.big-image {
+  height: 715px;
+  margin: 50px 0 50px;
+}
+
+/* =========================================
+   OVERLAY (bulletin board post)
+   ========================================= */
+.overlay {
+  display: none; /* hidden until the button is clicked */
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.7);
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+}
+
+.overlay.open {
+  display: flex;
+}
+
+.overlay-box {
+  position: relative;
+  width: 565px;
+  padding: 72px 47px 35px 56px;
+  background-color: var(--night);
+  border: 1px solid var(--line);
+}
+
+.overlay-box h2 {
+  color: var(--hot-pink);
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.overlay-box p {
+  font-size: 16px;
+  white-space: pre-line;
+}
+
+.close-button {
+  position: absolute;
+  top: 15px;
+  right: 20px;
+  background: none;
+  border: none;
+  color: var(--concrete);
+  font-size: 28px;
+  cursor: pointer;
+}
+
+.text-box {
+  margin-top: 30px;
+  margin-left: -9px;
+  padding: 16px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.text-box textarea {
+  width: 100%;
+  height: 80px;
+  background: none;
+  border: none;
+  color: var(--concrete);
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 16px;
+  resize: none;
+  outline: none;
+}
+
+.send-button {
+  display: block;
+  width: 36px;
+  height: 36px;
+  margin: 10px auto 0;
+  background-color: var(--hot-pink);
+  color: var(--night);
+  border: none;
+  border-radius: 50%;
+  font-size: 18px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.posted-text {
+  margin-top: 30px;
+  margin-left: -9px;
+  padding: 16px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* =========================================
+   PLACE PAGES (Magos, Skatescene, Skateducate)
+   ========================================= */
+
+/* Keeps the title and the two columns in the middle,
+   so they don't spread out on big screens */
+.page-title,
+.place-layout {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding-left: 40px;
+  padding-right: 40px;
+}
+
+.page-title {
+  padding-top: 43px;
+  padding-bottom: 15px;
+}
+
+.page-title p {
+  color: var(--hot-pink);
+  font-size: 12px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+}
+
+.page-title h1 {
+  color: var(--neon-lime);
+  font-size: 48px;
+}
+
+/* Two columns: left is 778 wide, right is 553 wide (like in Figma) */
+.place-layout {
+  display: grid;
+  grid-template-columns: 778fr 553fr;
+  gap: 32px;
+  align-items: start;
+  padding-bottom: 50px;
+}
+
+.box {
+  padding: 15px 20px 20px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+  margin-bottom: 27px;
+}
+
+.box h2 {
+  font-size: 26px;
+  margin-bottom: 8px;
+}
+
+.box p {
+  font-size: 14px;
+}
+
+.box-lime {
+  background-color: var(--neon-lime);
+  color: var(--night);
+  border: none;
+}
+
+/* Three photos in a row, same total width as the boxes above */
+.photo-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  gap: 24px;
+  margin-bottom: 40px;
+}
+
+.photo-row img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 240 / 172;
+  border: 2px solid var(--line);
+}
+
+/* The big video, same width as the photo row */
+.photo-big video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 778 / 319;
+  object-fit: cover;
+  background-color: #000000;
+  border: 2px solid var(--line);
+}
+
+.map {
+  aspect-ratio: 553 / 312; /* same shape as in Figma */
+  border: 2px solid var(--line);
+  margin-bottom: 30px;
+}
+
+.map iframe {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+
+/* address + opening hours box */
+.info-box {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px;
+  border: 1px solid var(--line);
+  margin-bottom: 30px;
+}
+
+.info-box h3 {
+  font-family: "Space Grotesk", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  margin-top: 6px;
+}
+
+.info-box p {
+  font-size: 14px;
+  white-space: pre-line;
+}
+
+.info-box > div {
+  width: 50%;
+}
+
+.info-buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+/* events box */
+.events {
+  padding: 20px 28px;
+  background-color: var(--card);
+  border: 1px solid var(--line);
+}
+
+.events h2 {
+  font-size: 30px;
+}
+
+.chips {
+  display: flex;
+  gap: 8px;
+  margin: 10px 0 20px;
+}
+
+.chip {
+  display: inline-block;
+  background-color: transparent;
+  color: var(--concrete);
+  font-family: "Space Grotesk", sans-serif;
+  padding: 4px 10px;
+  border: 1px solid var(--concrete);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+button.chip {
+    cursor: pointer;
+}
+
+button.ship:hover {
+  border-color: var(--neon-lime);
+  color: var(--neon-lime);
+}
+
+.chip-active,
+button.chip-active:hover {
+  background-color: var(--neon-lime);
+  color: var(--night);
+  border-color: var(--neon-lime);
+}
+
+/* the list that scrolls */
+.event-list {
+  height: 246px;
+  overflow-y: auto;
+  padding-right: 10px;
+}
+
+.event-list::-webkit-scrollbar {
+  width: 6px;
+}
+
+.event-list::-webkit-scrollbar-thumb {
+  background-color: var(--hot-pink);
+}
+
+.event-row {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  height: 72px;
+}
+
+.event-date {
+  width: 88px;
+  height: 56px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--hot-pink);
+  color: var(--night);
+  font-family: "Anton", sans-serif;
+  font-size: 18px;
+  text-transform: uppercase;
+}
+
+.event-title {
+  flex-grow: 1;
+  font-size: 14px;
+}

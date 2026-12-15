@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skate Aarhus - Home</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <a href="index.html" class="logo" translate="no">Skate Aarhus</a>
+    <nav>
+      <a href="index.html" class="current">Home</a>
+      <a href="magos.html">Magos</a>
+      <a href="skatescene.html">Skatescene</a>
+      <a href="skateducate.html">Skateducate</a>
+      <a href="index.html#bulletin">Skate buddy</a>
+    </nav>
+    <button class="button-outline lang-button" translate="no"><span class="lang-en active">EN</span> / <span class="lang-da">DA</span></button>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-text">
+        <h1>
+          <span>New to skateboarding in Aarhus?</span>
+          <span class="highlight">Start here.</span>
+        </h1>
+        <p>One place for spots, beginner sessions and people to skate with.</p>
+        <a href="#bulletin" class="button">Skate buddy bulletin board</a>
+      </div>
+      <div class="hero-image">
+        <img src="assets/Homepage.jpg" alt="Two skaters doing tricks on a ramp">
+      </div>
+    </section>
+
+    <!-- Three places -->
+    <section>
+      <h2 class="section-title">Three places to start</h2>
+
+      <article class="place-card">
+        <div class="place-text">
+          <h2>Magos skateshop</h2>
+          <p>Skater-run shop and hangout space. The community's front door.</p>
+          <a href="magos.html" class="button">Explore</a>
+        </div>
+        <div class="place-image">
+          <img src="assets/Magos.shop.homepage.jpg" alt="People inside Magos skateshop">
+        </div>
+      </article>
+
+      <article class="place-card">
+        <div class="place-text">
+          <h2>Aarhus skatescene</h2>
+          <p>Sunday skate classes and events. Where locals actually skate.</p>
+          <a href="skatescene.html" class="button">Explore</a>
+        </div>
+        <div class="place-image">
+          <img src="assets/Aarhus skatescene.png" alt="Skaters sitting inside Aarhus Skatescene">
+        </div>
+      </article>
+
+      <article class="place-card">
+        <div class="place-text">
+          <h2>Skateducate</h2>
+          <p>Sessions for women, girls and non-binary skaters at Conny, the pink container.</p>
+          <a href="skateducate.html" class="button">Explore</a>
+        </div>
+        <div class="place-image">
+          <img src="assets/Skateducate.home page.png" alt="Conny, the pink container">
+        </div>
+      </article>
+    </section>
+
+    <!-- Bulletin board -->
+    <section class="bulletin" id="bulletin">
+      <h2 class="section-title">Skate buddy bulletin board</h2>
+
+      <div class="board">
+        <article class="note">
+          <p>Looking for skate friends.
+Beginner, weekends.
+Beginner / Aarhus Skatescene
+Text me on IG: “IG handle”</p>
+          <small>Posted today, 14:52</small>
+        </article>
+
+        <article class="note">
+          <p>Hi, I’m looking for some girl beginner skaters, to join me for some weekend skateboarding in skatescene. Send me a message here: “IG handle”</p>
+          <small>Posted yesterday, 19:05</small>
+        </article>
+
+        <article class="note">
+          <p>Looking for people to skate with.
+
+Text me on Facebook: “facebook name”</p>
+          <small>Posted 12 Dec, 10:47</small>
+        </article>
+
+        <button class="button" id="open-overlay">Add your post</button>
+      </div>
+
+      <div class="big-image">
+        <img src="assets/homepage.2.jpeg" alt="Skaters at a skatepark under a bridge">
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========== OVERLAY (bulletin board post) ========== -->
+  <div class="overlay" id="overlay">
+    <div class="overlay-box">
+      <button class="close-button" id="close-overlay" translate="no">&times;</button>
+
+      <!-- Step 1: write the post -->
+      <div id="post-form">
+        <h2>Write your post here</h2>
+        <p>Tell other skaters what you need. Remember to include:
+• What you're looking for (a skate buddy, someone to learn with, a crew)
+• When (day and time)
+• Where (which spot or skatepark)
+• How people can contact you (Instagram, Facebook or phone)</p>
+        <div class="text-box">
+          <textarea id="post-input" placeholder="Start typing here."></textarea>
+          <button class="send-button" id="send-post" translate="no">&uarr;</button>
+        </div>
+      </div>
+
+      <!-- Step 2: the post is up -->
+      <div id="post-done" class="hidden">
+        <h2>Your post is up!</h2>
+        <p>Thanks! Your post is now live on the Skate Buddy bulletin board, so other skaters can see it and reach out to you. Keep an eye on your messages, and have fun skating!</p>
+        <p class="posted-text" id="posted-text" translate="no"></p>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <a href="mailto:hello@skateaarhus.dk" class="button-outline">Contact</a>
+    <p>Last updated: 9 December 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

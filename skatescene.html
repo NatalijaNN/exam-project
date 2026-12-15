@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skate Aarhus - Skatescene</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <a href="index.html" class="logo" translate="no">Skate Aarhus</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="magos.html">Magos</a>
+      <a href="skatescene.html" class="current">Skatescene</a>
+      <a href="skateducate.html">Skateducate</a>
+      <a href="index.html#bulletin">Skate buddy</a>
+    </nav>
+    <button class="button-outline lang-button" translate="no"><span class="lang-en active">EN</span> / <span class="lang-da">DA</span></button>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main>
+
+    <!-- Page title -->
+    <section class="page-title">
+      <p>Hall and wider scene</p>
+      <h1>Aarhus skatescene</h1>
+    </section>
+
+    <section class="place-layout">
+
+      <!-- Left column -->
+      <div class="left-column">
+        <article class="box">
+          <h2>About</h2>
+          <p>Aarhus Skatescene is an indoor skate spot in Viby J. Because it's indoors, you can skate whatever the weather, and it's open most evenings and on weekends. They also run skating classes, so it's a good place to start if you're new and want to learn the basics with someone showing you how. Lots of other skaters are around too, so you can pick up tips and meet people to skate with.</p>
+        </article>
+
+        <article class="box box-lime">
+          <h2>Your first visit</h2>
+          <p>Check the opening hours before you go, since the park is closed on Fridays. It's indoors, so you can skate in any weather. Bring your board and flat shoes if you have them, start in a quiet corner and watch the others for a while. If you want to learn the basics, ask about their skating classes when you arrive.</p>
+        </article>
+
+        <div class="photo-row">
+          <img src="assets/Skatescene.1.jpeg" alt="Photo from Aarhus skatescene">
+          <img src="assets/Skatescene.2.jpeg" alt="Photo from Aarhus skatescene">
+          <img src="assets/Skatescene.3.jpeg" alt="Photo from Aarhus skatescene">
+        </div>
+
+        <div class="photo-big">
+          <video src="assets/Aarhus skatescene-hb.mp4" controls></video>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="right-column">
+             <div class="map">
+          <iframe src="https://www.google.com/maps?q=Søren+Nymarks+Vej+6H,+8270+Viby+J&z=15&output=embed" loading="lazy" title="Map showing Aarhus Skatescene"></iframe>
+        </div>
+
+        <div class="info-box">
+          <div>
+            <h3>Address</h3>
+            <p>Søren Nymarks Vej 6H, Viby J</p>
+            <h3>Opening hours</h3>
+            <p>Monday - Thursday 17-21
+Friday Closed
+Saturday - Sunday 14-18</p>
+          </div>
+          <div>
+            <h3>More info &amp; latest news</h3>
+            <p>Follow us for upcoming events, class updates and the most recent news.</p>
+            <div class="info-buttons">
+              <a href="https://www.instagram.com/aarhusskatescene/" target="_blank" class="button-outline">Instagram</a>
+              <a href="https://www.facebook.com/AarhusSkateScene/" target="_blank" class="button-outline">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+               <div class="events">
+          <h2>Sessions and events</h2>
+          <div class="chips">
+            <button class="chip chip-active" data-filter="all">All</button>
+            <button class="chip" data-filter="event">Events</button>
+            <button class="chip" data-filter="session">Sessions</button>
+          </div>
+
+          <!-- This list scrolls -->
+          <div class="event-list">
+            <div class="event-row" data-type="session">
+              <span class="event-date">13 dec</span>
+              <span class="event-title">Sunday beginner class · 14:00–16:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="event">
+              <span class="event-date">20 dec</span>
+              <span class="event-title">Christmas skate jam · 15:00–19:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">27 dec</span>
+              <span class="event-title">Sunday beginner class · 14:00–16:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="event">
+              <span class="event-date">30 dec</span>
+              <span class="event-title">Best trick contest · 16:00–18:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">3 jan</span>
+              <span class="event-title">Sunday beginner class · 14:00–16:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">10 jan</span>
+              <span class="event-title">Intro to skating · 13:00–15:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">17 jan</span>
+              <span class="event-title">Sunday beginner class · 14:00–16:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="event">
+              <span class="event-date">24 jan</span>
+              <span class="event-title">Mini ramp jam · 15:00–18:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+          </div>
+        </div>
+
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <a href="mailto:hello@skateaarhus.dk" class="button-outline">Contact</a>
+    <p>Last updated: 7 December 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

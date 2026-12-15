@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skate Aarhus - Skateducate</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Space+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ========== HEADER ========== -->
+  <header>
+    <a href="index.html" class="logo" translate="no">Skate Aarhus</a>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="magos.html">Magos</a>
+      <a href="skatescene.html">Skatescene</a>
+      <a href="skateducate.html" class="current">Skateducate</a>
+      <a href="index.html#bulletin">Skate buddy</a>
+    </nav>
+    <button class="button-outline lang-button" translate="no"><span class="lang-en active">EN</span> / <span class="lang-da">DA</span></button>
+  </header>
+
+  <!-- ========== MAIN ========== -->
+  <main>
+
+    <!-- Page title -->
+    <section class="page-title">
+      <p>Sessions at Conny</p>
+      <h1>Skateducate</h1>
+    </section>
+
+    <section class="place-layout">
+
+      <!-- Left column -->
+      <div class="left-column">
+        <article class="box">
+          <h2>About</h2>
+          <p>Skateducate is a skate community for women, girls and non-binary skaters in Aarhus. They meet every Tuesday at Conny, the pink container at Institut for X. Beginners are very welcome, and the idea is to learn together and skate at your own pace. They don't have fixed times, so check their Instagram or Facebook to see when the next meet-up is.</p>
+        </article>
+
+        <article class="box box-lime">
+          <h2>Your first visit</h2>
+          <p>Skateducate meets every Tuesday at Conny, the pink container at Institut for X, but the times aren't fixed. Check their Instagram or Facebook to see when the next meet-up is. Sessions are for women, girls and non-binary skaters, and beginners are very welcome. Bring your board and flat shoes if you have them, and say hi when you arrive.</p>
+        </article>
+
+        <div class="photo-row">
+          <img src="assets/Skateducate.1.jpg" alt="Photo from Skateducate">
+          <img src="assets/Skateducate.2.png" alt="Photo from Skateducate">
+          <img src="assets/Skateducate.3.jpeg" alt="Photo from Skateducate">
+        </div>
+
+        <div class="photo-big">
+          <video src="assets/Skateducate_Aarhus-hb.mp4" controls></video>
+        </div>
+      </div>
+
+      <!-- Right column -->
+      <div class="right-column">
+               <div class="map">
+          <iframe src="https://www.google.com/maps?q=Institut+for+X,+Aarhus&z=15&output=embed" loading="lazy" title="Map showing Conny at Institut for X"></iframe>
+        </div>
+
+        <div class="info-box">
+          <div>
+            <h3>Address</h3>
+            <p>Conny, Institut for X, Aarhus</p>
+            <h3>Meet-ups</h3>
+            <p>Sessions held every Tuesday. Times are posted on Instagram and Facebook.</p>
+          </div>
+          <div>
+            <h3>More info &amp; latest news</h3>
+            <p>Follow us for upcoming events, class updates and the most recent news.</p>
+            <div class="info-buttons">
+              <a href="https://www.instagram.com/skateducate/?hl=da" target="_blank" class="button-outline">Instagram</a>
+              <a href="https://www.facebook.com/Skateducate/" target="_blank" class="button-outline">Facebook</a>
+            </div>
+          </div>
+        </div>
+
+              <div class="events">
+          <h2>Sessions and events</h2>
+          <div class="chips">
+            <button class="chip chip-active" data-filter="all">All</button>
+            <button class="chip" data-filter="event">Events</button>
+            <button class="chip" data-filter="session">Sessions</button>
+          </div>
+
+          <!-- This list scrolls -->
+          <div class="event-list">
+            <div class="event-row" data-type="session">
+              <span class="event-date">15 dec</span>
+              <span class="event-title">Tuesday meet-up · 18:00–20:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="event">
+              <span class="event-date">20 dec</span>
+              <span class="event-title">Christmas jam x Skatescene · 15:00–19:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">22 dec</span>
+              <span class="event-title">Christmas session · 18:00–20:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">29 dec</span>
+              <span class="event-title">Year-end meet-up · 18:00–21:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">5 jan</span>
+              <span class="event-title">First Tuesday of the year · 18:00–20:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">12 jan</span>
+              <span class="event-title">Tuesday meet-up · 18:00–20:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="session">
+              <span class="event-date">19 jan</span>
+              <span class="event-title">Learn to drop in x Skatescene · 16:00–18:00</span>
+              <span class="chip">Beginners</span>
+            </div>
+            <div class="event-row" data-type="event">
+              <span class="event-date">24 jan</span>
+              <span class="event-title">Mini ramp jam x Skatescene · 15:00–18:00</span>
+              <span class="chip">For everyone</span>
+            </div>
+          </div>
+        </div>
+
+    </section>
+
+  </main>
+
+  <!-- ========== FOOTER ========== -->
+  <footer>
+    <a href="mailto:hello@skateaarhus.dk" class="button-outline">Contact</a>
+    <p>Last updated: 10 December 2026</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
